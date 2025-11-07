@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | SCOOKET MEDIA</title>
+  <link rel="stylesheet" href="style.css" />
+
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <a href="index.html" class="logo"><img src="images/logo.png" alt="Logo"></a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a class="active" href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <h1>Contact Us</h1>
+    <p>We respond fast — let's talk about your project!</p>
+  </section>
+
+  <!-- CONTACT CONTENT -->
+  <section class="contact-container">
+
+    <!-- LEFT SIDE: INFO -->
+    <div class="contact-info" data-aos="fade-left">
+      <h2>Get in Touch</h2>
+      <p>Reach us via WhatsApp or call — we’re ready to assist you.</p>
+
+      <div class="info-box">
+        <h3>📞 Phone / WhatsApp</h3>
+        <p>+233 233246291306</p>
+      </div>
+
+      <div class="info-box">
+        <h3>📧 Email</h3>
+        <p>KEN OPPONG@gmail.com</p>
+      </div>
+
+      <div class="info-box">
+        <h3>📍 Location</h3>
+        <p>Kumasi, Ghana</p>
+      </div>
+    </div>
+
+    <!-- RIGHT SIDE: FORM -->
+    <form class="contact-form" action="https://formspree.io/f/mzzbqpyd" method="POST">
+
+      <label>Full Name</label>
+      <input type="text" name="name" placeholder="Enter your name" required>
+
+      <label>Email</label>
+      <input type="email" name="email" placeholder="Enter your email" required>
+
+      <label>Message / Order Details</label>
+      <textarea name="message" placeholder="Tell us what you need..." required></textarea>
+
+      <button type="submit" class="btn-primary">Send Message</button>
+
+      <a class="btn-whatsapp"
+         href="https://wa.me/233246291306?text=Hello%2C%20I%20want%20to%20place%20an%20order"
+         target="_blank">Order on WhatsApp</a>
+
+    </form>
+
+  </section>
+
+</body>
+</html>
